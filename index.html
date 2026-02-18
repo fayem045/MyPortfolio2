@@ -1,12 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Meta Tags & SEO -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JFMDevfolio</title>
+    <meta name="description" content="JFMDevfolio - Portfolio of Joanna Faye Manio, 3rd-year Computer Engineering student">
+    <meta name="keywords" content="portfolio, developer, engineer, projects, skills">
+    <meta name="theme-color" content="#0b0b0f">
+    
+    <title>JFMDevfolio | Joanna Faye Manio - Computer Engineer</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./style/landing.css">
     <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
+
+    <!-- Main wrapper (hidden while landing is visible) -->
+    <div id="mainWrapper">
 
     <!-- Sidebar -->
     <aside class="sidebar">
@@ -24,7 +35,7 @@
         <!-- Header -->
         <header class="navBar">
 
-            <div class="logo">JFMDevfolio</div>
+            <div class="logo"><a href="./landingPage.html">JFMDevfolio</a></div>
             <ul class="nav-links">
                 <li><a href="./index.html">Profile</a></li>
                 <li><a href="./achievements.html">Achievements</a></li>
@@ -34,9 +45,6 @@
 
         <!-- content -->
         <!-- Intro Image -->
-        <div class="introimg">
-            <img src="./image/Frontpic.jpg" alt="me">
-        </div>
          <div class="secondpart">
         <div class="left-section">
             <h1><span>JOANNA FAYE</span> <br> P. MANIO</h1>
@@ -55,11 +63,11 @@
                 <img src="./image/side (1).jpg" alt="Background Image" class="bg-image">
                 <img src="./image/front.jpg" alt="Portrait Image" class="portrait-image">
             </div>
-        </section>
         </div>
-        <section id="aboutme" class="aboutMe"> 
-        <h2 >About me</h2>
-        <article  class="article1">
+        <!-- ABOUT SECTION -->
+        <section id="aboutme" class="aboutMe">
+            <h2>About Me</h2>
+            <article class="article1">
                 <dl>
                     <dt>Name:</dt>
                     <dd>Joanna Faye Pineda Manio</dd>
@@ -83,10 +91,9 @@
                     <dt>Interests:</dt>
                     <dd>&nbsp &nbsp I enjoy spending my free time scrolling through my phone, staying updated with trends and technology. I also love immersing myself in books, expanding my knowledge and imagination. My passion lies in programming, electronics, and algorithm design, as I find problem-solving and innovation exciting. Additionally, I’m fascinated by the real-world applications of data structures and algorithms, seeing how they shape technology and efficiency in everyday life.</dd>
                 </dl>
-            </article>
-        </section>
-            <div id="skills"  class="Thirdpart">
-                <h2>Skills</h2>
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="Thirdpart">
+            <h2>Skills</h2>
                 <div class="skills">
                     <div class="skill-item"><strong>Java</strong><br><small>Data Structures like Deque, Heaps, and Self-Balancing Trees</small></div>
                     <div class="skill-item"><strong>Python</strong><br><small>Data structures, debugging, algorithm implementation, & GUI (Kivy/Tkinter)</small></div>
@@ -94,8 +101,10 @@
                     <div class="skill-item"><strong>AutoCAD</strong><br><small>Experienced in using AutoCAD.</small></div>
                     <div class="skill-item"><Strong>Breadboard</Strong><br><small>Basic knowledge using electronics materials & analyzing circuits.</small></div>
                 </div>
-                <h2>Goals</h2>
-                <div id="goals" class="goals">
+
+            <!-- GOALS SECTION -->
+            <h2>Goals</h2>
+            <div id="goals" class="goals">
                     <ul>
                         <li>Master Advanced Data Structures & Algorithms</li>
                         <li>Develop a Full-Stack Application</li>
@@ -108,13 +117,24 @@
                     </ul>
                     <p class="quote">"The power of water is in its adaptability—soft yet unyielding, it carves mountains by yielding to them."</p>
                 </div>
-            </div>
-            
+        </section>
+        
+        <!-- FOOTER -->
         <footer class="footer">
             <blockquote>
-                © 2025 JFMDevfolio. All rights reserves.
+                © 2025 JFMDevfolio. All rights reserved.
             </blockquote>
         </footer>
+
+        </div> <!-- end .main-content -->
+    </div> <!-- end #mainWrapper -->
+
+    <!-- ========================================
+         SCRIPTS
+         ======================================== -->
+    
+    <!-- Landing & Animation Scripts -->
+    <script src="./animations/landing-scripts.js"></script>
 
 </body>
 </html>

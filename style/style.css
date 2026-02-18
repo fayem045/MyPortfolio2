@@ -8,7 +8,7 @@ body {
     text-align: justify;
 }
 .secondpart{
-    gap: 0px;
+    gap: 0;
     display: flex;
 }
     
@@ -25,7 +25,7 @@ body {
     padding: 20px;
     left: 0;
     top: 0;
-    padding-top: 60px;
+    padding-top: 0px;
 }
 
 .sidebar ul {
@@ -72,7 +72,7 @@ body {
     left: 0;
     right: 0;
     width: auto;
-    z-index: 1000;
+    z-index: 2000;
 }
 
 /* Logo */
@@ -314,4 +314,47 @@ h2 {
     bottom: 0;
     left: 0;
     width: 100%;
+}
+
+/* ============================================
+   SCROLL-TRIGGERED ANIMATIONS
+   ============================================ */
+
+/**
+ * Fade-in-up animation for portfolio sections
+ * Elements start invisible and slide up into view
+ */
+.scroll-animate {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Sidebar fade-in animation */
+.sidebar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Main content fade-in animation */
+.main-content {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Section animations */
+.aboutMe,
+.Thirdpart,
+.goals {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Footer animation */
+.footer {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
